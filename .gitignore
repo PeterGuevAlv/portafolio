@@ -1,0 +1,8 @@
+# Dependencias y resultado de compilar: se regeneran, no se suben
+node_modules/
+dist/
+
+# Variables de entorno y registros: nunca deben subirse
+.env*
+*.log
+.DS_Store
